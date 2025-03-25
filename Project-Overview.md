@@ -1,6 +1,17 @@
 # Orthotech Solutions
 The domain of our WordPress site is Orthopedic Technology. At OrthoTech Solutions, our medical supply business specializes in providing tailored orthopedic products to individuals with musculoskeletal conditions. We use 3D printing technology and artificial intelligence (AI) to accurately image our clients' musculoskeletal composition and condition(s), ensuring greater comfort and expedited recovery, in comparison to traditional orthopedic products. At OrthoTech Solutions, we recognize the uniqueness of each person’s condition; prioritizing our customers’ well-being, and are cognizant of the challenges of recovery. Our website is intended to provide individuals with customizable, high-quality orthopedic products, aimed at improving patient recovery, well-being, and overall musculoskeletal health. We offer a variety of essential products, ranging from braces to supports, facilitating accessibility to customizable and effective solutions. We strive to make the acquisition of orthopedic supplies convenient and efficient, through providing an intuitive interface, secure online payments, and reliable customer support.
 
+## Our Mission
+To provide personalised, high-quality orthopedic products that prioritise individual needs to ensure comfort, safety and effective healing.
+
+## Our Vision
+To be the leading local provider of personalised orthopedic solutions that enhances the quality of life for those with musculoskeletal conditions and injuries.
+
+## Our Values
+- Personalisation: recognizing the uniqueness of each person’s injury or condition;
+- Empathy: prioritizing our customers’ well-being and understanding the challenges of recovery.
+- Innovation: to continually enhance our products to meet the changing needs of our customers.
+
 ## Core Pages
 [OrthoTechSolutions.com/Testimonials](http://orthotechsolutions.com/Testimonials): To showcase feedback from previous customers, to develop trust and credibility with potential clients.
 
