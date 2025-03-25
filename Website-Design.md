@@ -1,4 +1,6 @@
-**Theme**: Neve https://wordpress.org/themes/neve/
+**Theme**: Neve 
+
+**URL**: https://wordpress.org/themes/neve/
 
 **Popularity**: 300,000+ active installations
 
