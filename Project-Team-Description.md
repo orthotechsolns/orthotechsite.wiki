@@ -1,5 +1,5 @@
-## Isabell Munroe (816033501)
+## Isabell Munroe
 
-## Gennesis Bethelmy (816037099)
+## Gennesis Bethelmy
 
-## Akash Ramlogan (816036907)
+## Akash Ramlogan
