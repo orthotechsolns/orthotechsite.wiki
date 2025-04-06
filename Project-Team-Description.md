@@ -1,5 +1,5 @@
 ## Isabell Munroe
-
+### Roles undertaken in project:
 * Creation and registration of the custom post types, custom fields, and relationships.
 * Devising the different kinds of digital content for each custom post type.  
 * Creation of user roles and permissions for the different types of users.
