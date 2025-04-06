@@ -141,3 +141,6 @@ The purpose of this query is to display 4 products per page from a custom post t
 # Interactive Features
 1. AI Chatbot
 We feature a floating action button on all pages which users can easily click/tap to access an AI chatbot window in which they can ask a myriad of questions about our products or orthopedic technology in general.
+
+2. Search
+Enables searching through the website's content.
