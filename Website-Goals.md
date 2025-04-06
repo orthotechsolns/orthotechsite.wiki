@@ -11,4 +11,4 @@ The purpose of the OrthoTech Solutions website is to provide individuals with ea
 
 - Testimonials: Share real customer experiences and success stories, highlighting the effectiveness of our products and commitment to customer satisfaction.
 
-- Photos: Offer visual representation of products, helping customers make informed choices by seeing detailed images of available orthopedic items.
+- Photos: Offer visual representation of the creation of our products, to build customer trust through showcasing the effort and care going into the development of our products.
