@@ -13,13 +13,13 @@ To be the leading local provider of personalised orthopedic solutions that enhan
 - Innovation: to continually enhance our products to meet the changing needs of our customers.
 
 ## Core Pages
-[OrthoTechSolutions.com/Testimonials](http://orthotechsolutions.com/Testimonials): To showcase feedback from previous customers, to develop trust and credibility with potential clients.
+[/Testimonials](http://orthotechsolutions.com/Testimonials): To showcase feedback from previous customers, to develop trust and credibility with potential clients.
 
-[OrthoTechSolutions.com/FAQs](http://orthotechsolutions.com/FAQs): To provide quick and easily accessible answers to frequent queries that users may have regarding a product, service, and/or issue. 
+[/FAQs](http://orthotechsolutions.com/FAQs): To provide quick and easily accessible answers to frequent queries that users may have regarding a product, service, and/or issue. 
 
-[OrthotTechSolutions.com/Photos](http://orthottechsolutions.com/Photos): To highlight the process and craftsmanship behind our products.
+[/Photos](http://orthottechsolutions.com/Photos): To highlight the process and craftsmanship behind our products.
 
-[OrthotTechSolutions.com/Products](http://orthottechsolutions.com/Products): To showcase the products that we offer, providing details including the product name, description, and an image. 
+[/Products](http://orthottechsolutions.com/Products): To showcase the products that we offer, providing details including the product name, description, and an image. 
 
 ## Interactive Features
 Moreover, a unique interactive feature on our site is our Ortho AI Chatbot, in which customers can turn to for answers to questions, not covered in the FAQs. Lastly, the theme that we have chosen for our site is [Neve](https://wordpress.org/themes/neve/)
