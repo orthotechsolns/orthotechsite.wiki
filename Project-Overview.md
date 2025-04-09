@@ -21,8 +21,10 @@ To be the leading local provider of personalised orthopedic solutions that enhan
 
 [/products](https://www.orthotech.free.nf/products/): To showcase the products that we offer, providing details including the product name, description, and an image. 
 
+[/forum](http://www.orthotech.free.nf/forum/): A forum for our customers to engage with us and the community on topics related to orthopedics. customers can also get answers from our certified support staff here easily.
+
 ## Interactive Features
-Moreover, a unique interactive feature on our site is our Ortho AI Chatbot, in which customers can turn to for answers to questions, that may be not covered in the FAQs, or relating to orthopedic technology in general.
+Moreover, a unique interactive feature on our site is our Ortho AI Chatbot, in which customers can turn to for answers to questions that may be not covered in the FAQs or relating to orthopedic technology in general.
 
 ## Chosen Theme
 The theme that we have chosen for our site is [Neve](https://wordpress.org/themes/neve/)
